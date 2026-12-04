@@ -488,7 +488,7 @@
 
   // редактор «на місці» для адміністратора (мами)
   var es = document.createElement('script');
-  es.src = '/assets/js/editor.js?v=20261022b';
+  es.src = '/assets/js/editor.js?v=20261204';
   es.defer = true;
   document.body.appendChild(es);
 })();
